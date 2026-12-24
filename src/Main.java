@@ -22,7 +22,8 @@ public class Main {
         System.out.println(mercedes001);
         System.out.println(mercedes001.age);
 
-        System.out.println("Neki kod koji sam dodavao nedelju dana");
+
+        System.out.println("Neki novi kod koji sam uradio");
 
 
     }
